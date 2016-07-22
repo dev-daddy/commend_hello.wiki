@@ -1,5 +1,7 @@
 GitHub를 이용한 협업 연습 저장소의 위키입니다!
 
+[[여기|https://github.com/dev-daddy/commend_hello/wiki/미생성된 문서]]를 클릭하세요.
+
 ---
 
 # 프로젝트
