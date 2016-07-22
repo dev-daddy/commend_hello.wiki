@@ -35,5 +35,5 @@ GitHub를 이용한 협업 연습 저장소의 위키입니다!
 [Test1](https://github.com/dev-daddy/commend_hello/wiki/Test1)
 
 [테스트 링크](https://github.com/dev-daddy/commend_hello)
-[[미생성된 문서]]
+
 [미생성된 문서](https://github.com/dev-daddy/commend_hello/wiki/미생성된 문서)
